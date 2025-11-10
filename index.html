@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/IMG-20250208-WA0051.jpg">
+  <link rel="stylesheet" href="./style.css">
+  
+  <title>Mortgage repayment calculator | techglory.swe</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <section id="body">
+    <form >
+      <div id="div1">
+        <p>Morgage Calculator</p>
+        <p id="reset">Clear All</p>
+      </div>
+
+      <div id="div2">
+        <label for="amount">Morgage Amount</label>
+        <div>
+          <p>$</p>
+          <input type="text" id="amount">
+        </div>
+      </div>
+
+      <div id="div3">
+        <div>
+          <label for="term">Morgage Term</label>
+          <div>
+            <input type="text" id="term">
+            <p>years</p>
+          </div>
+        </div>
+
+        <div>
+          <label for="rate">Interest Rate</label>
+          <div>
+            <input type="text" id="rate">
+            <p>%</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="div4">
+        <label for="type">Morgage Type</label>
+        <div>
+          <input type="radio" value="repayment" name="type">
+          <span>Repayment</span>
+        </div>
+        <div>
+          <input type="radio" value="interest" name="type">
+          <span>Interest Only</span>
+        </div>
+      </div>
+
+      <div id="div5">
+        <img src="./assets/images/icon-calculator.svg" alt="">
+        <p>Calculate Repayments</p>
+      </div>
+    </form>
+
+    <!--empty results  -->
+    <div class="emptyResult">
+      <img src="./assets/images/illustration-empty.svg" alt="">
+      <p>Results shown here</p>
+      <p>Complete the form and click “calculate repayments” to <br> see what 
+  your monthly repayments would be.</p>
+    </div>
+
+    <!-- complete results  -->
+     <div class="completeResult">
+      <p>Your results</p>
+      <p id="p">
+        Your results are shown below based on the information <br> you provided. 
+  To adjust the results, edit the form and <br> click “calculate repayments” again.
+      </p>
+
+      <div>
+        <span id="s">Your monthly repayments</span>
+        <p>$ <span id="monthly">0.00</span></p>
+        <hr>
+        <span id="r">Total you'll repay over the term</span>
+        <p>$ <span id="total">0.00</span></p>
+      </div>
+     </div>
+  </section>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://techglory-swe.vercel.app/">techglory.swe</a>.
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
